@@ -524,6 +524,24 @@
       "kind": "官方资料",
       "source": "tracker",
       "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261225-xr-harness",
+      "category": "agents",
+      "title": "XR-Harness · Unified Embodiment Primitives for Physical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.26417",
+      "zh": "自变量提出 RAP 本体发现协议、异步多频率执行与独立物理结果验证。",
+      "en": "X Square Robot introduces RAP-based embodiment discovery, asynchronous multi-rate execution, and separate outcome verification.",
+      "tags": [
+        "RUA",
+        "RAP",
+        "Harness",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25",
+      "published": "2026-12-16"
     }
   ]
 }
