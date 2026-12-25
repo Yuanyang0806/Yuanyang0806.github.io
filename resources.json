@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-25",
+  "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
+  "items": [
+    {
+      "id": "r001",
+      "category": "fundamentals",
+      "title": "机器人工程师学习计划（试读版）",
+      "url": "https://lain-database.feishu.cn/wiki/PgYswrFOZixDJEkilrPcSJ1cnRD",
+      "zh": "从工程实践进入机器人系统，适合作为入门路线参考。",
+      "en": "An engineering-oriented robotics learning roadmap.",
+      "tags": [
+        "入门",
+        "Engineering",
+        "Roadmap"
+      ],
+      "kind": "学习路线",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r002",
+      "category": "fundamentals",
+      "title": "具身机器人专题",
+      "url": "https://riqj1o8d3cs.feishu.cn/wiki/OS0KwH4RYi4zhFkdxSLcUM16nqh",
+      "zh": "专题资料索引。",
+      "en": "Topic-based embodied robotics resource index.",
+      "tags": [
+        "入门",
+        "Embodied Robotics"
+      ],
+      "kind": "资料索引",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r003",
+      "category": "tools",
+      "title": "LeRobot",
+      "url": "https://huggingface.co/lerobot",
+      "zh": "机器人数据、训练与部署相关工具入口。",
+      "en": "Robotics data, training and deployment resources.",
+      "tags": [
+        "Hugging Face",
+        "Data",
+        "Policy"
+      ],
+      "kind": "项目",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r004",
+      "category": "fundamentals",
+      "title": "Arthals · 具身智能导论",
+      "url": "https://arthals.ink/tags/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA",
+      "zh": "具身机器人博客与入门笔记。",
+      "en": "Introductory embodied robotics tutorials.",
+      "tags": [
+        "视觉",
+        "Grasping"
+      ],
+      "kind": "教程",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r005",
+      "category": "papers",
+      "title": "Robot Manipulation Knowledge Base",
+      "url": "https://dreamfallenflowers.github.io/Paper-Leaderboard-For-Robot-Manipulation/",
+      "zh": "机器人操作论文导航。",
+      "en": "A paper index for robotic manipulation.",
+      "tags": [
+        "Manipulation",
+        "Literature"
+      ],
+      "kind": "论文索引",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r006",
+      "category": "fundamentals",
+      "title": "具身智能新手名词表",
+      "url": "https://embodiedterms.com/",
+      "zh": "机器人及具身智能术语学习。",
+      "en": "Glossary for embodied AI and robotics.",
+      "tags": [
+        "术语",
+        "Glossary"
+      ],
+      "kind": "参考工具",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r007",
+      "category": "fundamentals",
+      "title": "BotEdu",
+      "url": "https://botedu.ai/zh",
+      "zh": "机器人教育与实践项目资料。",
+      "en": "Robotics education and hands-on resources.",
+      "tags": [
+        "教育",
+        "Practice"
+      ],
+      "kind": "资料索引",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r008",
+      "category": "industry",
+      "title": "RobotMap",
+      "url": "https://hirobotmap.com/",
+      "zh": "机器人企业与行业观察入口。",
+      "en": "A directory for exploring robotics companies.",
+      "tags": [
+        "行业",
+        "Companies"
+      ],
+      "kind": "行业索引",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r009",
+      "category": "fundamentals",
+      "title": "RL × Robotics 学习地图",
+      "url": "https://rl-robotics.github.io/",
+      "zh": "按学习路线整理的强化学习与机器人知识。",
+      "en": "Learning map for reinforcement learning and robotics.",
+      "tags": [
+        "RL",
+        "Control"
+      ],
+      "kind": "学习路线",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r010",
+      "category": "tools",
+      "title": "ModelScope 模型库",
+      "url": "https://modelscope.cn/models",
+      "zh": "模型检索和使用入口。",
+      "en": "Model discovery hub.",
+      "tags": [
+        "Models",
+        "AI"
+      ],
+      "kind": "平台",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r011",
+      "category": "industry",
+      "title": "MIT Technology Review · AI",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "zh": "AI 技术与行业报道。",
+      "en": "AI technology and industry reporting.",
+      "tags": [
+        "News",
+        "AI"
+      ],
+      "kind": "媒体",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r012",
+      "category": "industry",
+      "title": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/",
+      "zh": "工程技术与机器人资讯。",
+      "en": "Engineering and robotics reporting.",
+      "tags": [
+        "Engineering",
+        "News"
+      ],
+      "kind": "媒体",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r013",
+      "category": "papers",
+      "title": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "zh": "每日论文发现入口；由原收藏的日期链接整理为常用入口。",
+      "en": "Daily paper discovery; canonical entry from dated bookmarks.",
+      "tags": [
+        "Daily",
+        "AI"
+      ],
+      "kind": "论文追踪",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r014",
+      "category": "papers",
+      "title": "arXiv Daily · Robotics",
+      "url": "https://www.arxivdaily.com/?major=HOT&subcat=cs.RO",
+      "zh": "机器人学论文更新索引。",
+      "en": "Robotics paper discovery and updates.",
+      "tags": [
+        "arXiv",
+        "Robotics"
+      ],
+      "kind": "论文追踪",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r015",
+      "category": "papers",
+      "title": "Robotics arXiv Daily",
+      "url": "https://jiangranlv.github.io/robotics_arXiv_daily/",
+      "zh": "机器人学每日论文导航。",
+      "en": "Daily robotics paper index.",
+      "tags": [
+        "arXiv",
+        "Robotics"
+      ],
+      "kind": "论文追踪",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r016",
+      "category": "papers",
+      "title": "RoboDojo",
+      "url": "https://robodojo-benchmark.com/",
+      "zh": "机器人操作评测基准项目。",
+      "en": "Benchmark project for robotic manipulation.",
+      "tags": [
+        "Benchmark",
+        "Manipulation"
+      ],
+      "kind": "基准",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r017",
+      "category": "tools",
+      "title": "WALL-OSS 部署教程",
+      "url": "https://x2-robot.feishu.cn/wiki/D6EZwG7OziHVFukS8XncleKAnoc",
+      "zh": "模型部署资料入口，访问权限以原站为准。",
+      "en": "Deployment guide; original access permissions apply.",
+      "tags": [
+        "Deployment",
+        "VLA"
+      ],
+      "kind": "教程",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r018",
+      "category": "models",
+      "title": "Galaxea G0.5",
+      "url": "https://opengalaxea.github.io/G05/",
+      "zh": "机器人推理与动作模型项目。",
+      "en": "Robot reasoning and action model project.",
+      "tags": [
+        "VLA",
+        "Model"
+      ],
+      "kind": "项目",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r019",
+      "category": "models",
+      "title": "Figure Helix 2.5",
+      "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+      "zh": "Figure 的模型研究发布。",
+      "en": "Figure's model research update.",
+      "tags": [
+        "VLA",
+        "Generalization"
+      ],
+      "kind": "机构发布",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r020",
+      "category": "models",
+      "title": "LingBot-VLA 2.0",
+      "url": "https://technology.robbyant.com/lingbot-vla-v2",
+      "zh": "Robbyant 机器人基础模型项目。",
+      "en": "Robbyant robot foundation model project.",
+      "tags": [
+        "VLA",
+        "Model"
+      ],
+      "kind": "项目",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r021",
+      "category": "industry",
+      "title": "Genesis AI",
+      "url": "https://www.genesis.ai/",
+      "zh": "机器人智能公司官网。",
+      "en": "Robotics AI company website.",
+      "tags": [
+        "Company",
+        "AI"
+      ],
+      "kind": "机构",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r022",
+      "category": "industry",
+      "title": "Figure AI",
+      "url": "https://www.figure.ai/",
+      "zh": "Figure 人形机器人项目与新闻。",
+      "en": "Figure's humanoid robotics projects and news.",
+      "tags": [
+        "Company",
+        "Humanoid"
+      ],
+      "kind": "机构",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r023",
+      "category": "fundamentals",
+      "title": "关于读硕博的一些建议",
+      "url": "https://mp.weixin.qq.com/s/DkFAuZ3JqfM3j0mpzeqS1w?scene=1&click_id=8",
+      "zh": "科研学习和读研经验分享，来自原收藏。",
+      "en": "Graduate research advice collected in the original list.",
+      "tags": [
+        "科研学习"
+      ],
+      "kind": "经验文章",
+      "source": "collection",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r024",
+      "category": "agents",
+      "title": "ORA · Open Robot-Use Agents",
+      "url": "https://github.com/fast-rua/ORA",
+      "zh": "开放的机器人智能体执行框架；适合参考工具、执行监督和评估边界。",
+      "en": "An open robot-use agent harness with tools, supervised execution and evaluation boundaries.",
+      "tags": [
+        "RUA",
+        "Harness",
+        "GitHub"
+      ],
+      "kind": "开源项目",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r025",
+      "category": "agents",
+      "title": "LoopROS",
+      "url": "https://arxiv.org/abs/2612.16642",
+      "zh": "逻辑/物理约束与任务内、跨任务纠错框架。",
+      "en": "Logical and physical constraints with within- and across-episode revision.",
+      "tags": [
+        "RUA",
+        "Recovery",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "r026",
+      "category": "agents",
+      "title": "LongRua-Mech",
+      "url": "https://arxiv.org/abs/2612.36158",
+      "zh": "自主编排与物理验证分层；三值证据及接触控制。",
+      "en": "Separates agency from physical accountability; uses evidence and contact control.",
+      "tags": [
+        "RUA",
+        "Evidence",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "r027",
+      "category": "agents",
+      "title": "Robo-Pi · What Makes a Good Harness for Robot-Use Agents?",
+      "url": "https://arxiv.org/abs/2612.38661",
+      "zh": "研究模型推理与本地控制的分工，以及 Harness 成本。",
+      "en": "Studies delegation to local controllers and harness costs.",
+      "tags": [
+        "RUA",
+        "Control",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "r028",
+      "category": "agents",
+      "title": "RUA-Arena",
+      "url": "https://arxiv.org/abs/2612.37516",
+      "zh": "针对机器人智能体 Harness 的实践、冻结、迁移评测。",
+      "en": "Evaluates harness transfer with practice, freeze, and transfer phases.",
+      "tags": [
+        "Benchmark",
+        "Transfer",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "r029",
+      "category": "agents",
+      "title": "RUABench",
+      "url": "https://ruabench.github.io/",
+      "zh": "将推理耗时与连续物理场景时间耦合的动态操作评测。",
+      "en": "Dynamic manipulation benchmark coupling inference latency with simulation time.",
+      "tags": [
+        "Benchmark",
+        "Real-time"
+      ],
+      "kind": "基准",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r030",
+      "category": "marine",
+      "title": "Stonefish",
+      "url": "https://stonefish.readthedocs.io/en/latest/",
+      "zh": "海洋机器人水动力、传感和 ROS 仿真文档。",
+      "en": "Marine robotics physics, rendering and ROS simulation documentation.",
+      "tags": [
+        "Simulation",
+        "Hydrodynamics",
+        "ROS"
+      ],
+      "kind": "官方文档",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r031",
+      "category": "marine",
+      "title": "OceanSim",
+      "url": "https://github.com/umfieldrobotics/OceanSim",
+      "zh": "GPU 加速水下机器人感知仿真框架。",
+      "en": "GPU-accelerated underwater robot perception simulation.",
+      "tags": [
+        "Simulation",
+        "Perception",
+        "GitHub"
+      ],
+      "kind": "开源项目",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r032",
+      "category": "marine",
+      "title": "HoloOcean",
+      "url": "https://robots.et.byu.edu/holoocean/",
+      "zh": "水下机器人多种传感器与环境仿真项目。",
+      "en": "Underwater robotics simulation with multiple sensor modalities.",
+      "tags": [
+        "Simulation",
+        "Sensors"
+      ],
+      "kind": "项目",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r033",
+      "category": "marine",
+      "title": "BlueROV2 操作手册",
+      "url": "https://bluerobotics.com/learn/bluerov2-operation/",
+      "zh": "设备操作模式与部署检查，供机器人本体约束参考。",
+      "en": "Vehicle operating modes and deployment guidance.",
+      "tags": [
+        "ROV",
+        "Hardware"
+      ],
+      "kind": "官方文档",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r034",
+      "category": "marine",
+      "title": "Reach Alpha 5",
+      "url": "https://reachrobotics.com/products/reach-alpha/reach-alpha-5",
+      "zh": "轻型水下机械臂规格与设备能力参考。",
+      "en": "Lightweight underwater manipulator specifications.",
+      "tags": [
+        "Manipulator",
+        "Hardware"
+      ],
+      "kind": "官方资料",
+      "source": "tracker",
+      "added": "2026-12-25"
+    }
+  ]
+}
