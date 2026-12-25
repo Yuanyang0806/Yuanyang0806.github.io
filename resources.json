@@ -590,6 +590,41 @@
       "kind": "论文预印本",
       "source": "tracker",
       "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261225-ora-omni",
+      "category": "models",
+      "title": "Ora · Real-Time, Long-Context Robot Intelligence",
+      "url": "https://ora-omni.github.io/",
+      "zh": "Amazon FAR 等团队的9B实时机器人动作模型，统一视觉语言推理和动作序列；已发布推理代码与权重，技术报告及训练/RL实现待发布。",
+      "en": "A 9B real-time robot action model combining visual-language reasoning and action tokens; inference code and weights released, report and training/RL code pending.",
+      "tags": [
+        "RUA",
+        "ROMA",
+        "RL",
+        "Real-time"
+      ],
+      "kind": "项目与模型",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261225-fast-rua",
+      "category": "agents",
+      "title": "Fast-RUA · Post-Training a Real-Time Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.06021",
+      "zh": "结合3D几何工具、简洁专家轨迹SFT和仿真在线RL，研究本地RUA的操作能力、延迟与训练开销。",
+      "en": "Combines 3D tools, concise expert-trajectory SFT and online simulation RL for local robot-use agents.",
+      "tags": [
+        "RUA",
+        "Harness",
+        "SFT",
+        "RL",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25"
     }
   ]
 }
