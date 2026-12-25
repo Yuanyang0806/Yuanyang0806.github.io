@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Robot Resource Library | Yuanyang Liu</title>
+<meta content="Curated robotics and AI learning resources, papers, frameworks and marine robotics references." name="description"/>
+<link href="/style.css?v=3" rel="stylesheet"/>
+<style>
+.resource-hero{padding-bottom:45px}
+.resource-summary{display:flex;flex-wrap:wrap;gap:12px;margin-top:21px}
+.resource-summary span{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:7px 12px;color:var(--muted);font:600 12px ui-monospace,monospace}
+.resource-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;margin-bottom:20px}
+.resource-search{width:100%;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:12px;padding:12px 15px;font:inherit}
+.resource-search:focus{outline:2px solid var(--primary);outline-offset:2px}
+.resource-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.resource-filter button{border:1px solid var(--border);color:var(--muted);background:var(--card);border-radius:8px;font-weight:650;padding:8px 12px;cursor:pointer}
+.resource-filter button[aria-pressed=true]{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.resource-card{display:flex;flex-direction:column;min-width:0;padding:20px;background:var(--card);border:1px solid var(--border);border-radius:14px;transition:border-color .15s,transform .15s}
+.resource-card:hover{transform:translateY(-2px);border-color:var(--primary)}
+.resource-card h3{font-size:18px;line-height:1.4;overflow-wrap:anywhere;color:var(--heading);margin:12px 0 8px}
+.resource-card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 12px}
+.resource-kicker{display:flex;justify-content:space-between;gap:7px;color:var(--primary);font:650 11px ui-monospace,monospace}
+.resource-tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 15px}
+.resource-tags span{font-size:11px;border-radius:6px;color:var(--muted);border:1px solid var(--border);padding:3px 7px}
+.resource-footer{border-top:1px solid var(--border);padding-top:12px;margin-top:auto;font-size:11px;line-height:1.7;color:var(--muted)}
+.resource-footer strong{display:block;font-size:12px;color:var(--primary);font-weight:700}
+.resource-state{padding:20px;color:var(--muted);border:1px dashed var(--border);border-radius:12px}
+.resource-note{color:var(--muted);font-size:13px;margin:24px 0 0}
+.resource-count{color:var(--muted);font-size:14px;white-space:nowrap}
+@media(max-width:980px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.resource-grid{grid-template-columns:1fr}.resource-controls{grid-template-columns:1fr;gap:8px}.resource-count{white-space:normal}.resource-card{padding:17px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container nav-container">
+<a class="logo" data-en="Home" data-zh="Home" href="/">Home</a>
+<nav class="nav-links" id="navLinks">
+<a data-en="Home" data-zh="首页" href="/">首页</a>
+<a data-en="Research" data-zh="研究" href="/index.html#research">研究</a>
+<a data-en="Projects" data-zh="项目" href="/index.html#projects">项目</a>
+<a data-en="Publications" data-zh="论文" href="/publications.html">论文</a>
+<a data-en="Notes" data-zh="笔记" href="/notes.html">笔记</a>
+<a data-en="Library" data-zh="资料库" href="/resources.html" aria-current="page">资料库</a>
+<a data-en="CV" data-zh="CV" href="/cv.html">CV</a>
+<a data-en="Contact" data-zh="联系" href="/index.html#contact">联系</a>
+</nav>
+<div class="nav-actions">
+<button class="lang-toggle" id="langToggle">English</button>
+<button class="menu-toggle" id="menuToggle">☰</button>
+</div>
+</div>
+</header>
+<main>
+<section class="page-hero resource-hero"><div class="container">
+<p class="section-kicker">REFERENCE INDEX / LIVING LIBRARY</p>
+<h1 data-en="Robot Resource Library" data-zh="机器人资料库">机器人资料库</h1>
+<p data-en="A growing collection of learning routes, papers, tools, models and marine robotics references. Find resources by topic or search by title and keyword." data-zh="持续整理优秀的机器人学习路线、论文、工具、模型与海洋机器人资料。按主题筛选，或搜索名称与关键词。">持续整理优秀的机器人学习路线、论文、工具、模型与海洋机器人资料。按主题筛选，或搜索名称与关键词。</p>
+<div class="resource-summary"><span id="resource-total">—</span><span id="resource-updated">—</span><span data-en="Original links · Curated index" data-zh="原始链接 · 精选索引">原始链接 · 精选索引</span></div>
+</div></section>
+<section class="section"><div class="container"><div class="resource-controls"><input type="search" class="resource-search" id="resource-search" aria-label="搜索资料" placeholder="搜索：RUA、ROS、抓取、RL、水下…"><span class="resource-count" id="resource-count" aria-live="polite"></span></div>
+<div class="resource-filter" id="resource-filter" role="group" aria-label="主题筛选">
+<button type="button" data-cat="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+<button type="button" data-cat="fundamentals" aria-pressed="false" data-zh="基础与教程" data-en="Foundations">基础与教程</button>
+<button type="button" data-cat="papers" aria-pressed="false" data-zh="论文与基准" data-en="Papers">论文与基准</button>
+<button type="button" data-cat="agents" aria-pressed="false" data-zh="RUA 与 Harness" data-en="RUA &amp; Harness">RUA 与 Harness</button>
+<button type="button" data-cat="tools" aria-pressed="false" data-zh="工程工具" data-en="Tools">工程工具</button>
+<button type="button" data-cat="models" aria-pressed="false" data-zh="机器人模型" data-en="Models">机器人模型</button>
+<button type="button" data-cat="marine" aria-pressed="false" data-zh="海洋机器人" data-en="Marine robotics">海洋机器人</button>
+<button type="button" data-cat="industry" aria-pressed="false" data-zh="产业观察" data-en="Industry">产业观察</button>
+</div>
+<div id="resource-grid" class="resource-grid"></div><p class="resource-state" id="resource-state" data-zh="正在载入资料…" data-en="Loading resources…">正在载入资料…</p>
+<p class="resource-note" data-en="Imported bookmarks are not individually validated. Tracked research entries cite original sources; preprints are not peer-reviewed by default. No private research plans or unpublished data are included." data-zh="原收藏链接不代表逐一验证或复现；后续科研追踪条目引用原始来源，预印本不等同于同行评审。此索引不收录内部研究规划和未公开实验数据。">原收藏链接不代表逐一验证或复现；后续科研追踪条目引用原始来源，预印本不等同于同行评审。此索引不收录内部研究规划和未公开实验数据。</p>
+</div></section>
+</main>
+<footer class="footer">
+<div class="container footer-content">
+<span>© 2026 Yuanyang Liu</span>
+<span data-en="Built with GitHub Pages" data-zh="Built with GitHub Pages">Built with GitHub Pages</span>
+</div>
+</footer>
+<script src="/script.js?v=3"></script>
+<script src="/resources.js?v=1"></script>
+</body>
+</html>
