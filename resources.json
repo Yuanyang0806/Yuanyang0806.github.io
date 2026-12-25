@@ -542,6 +542,54 @@
       "source": "tracker",
       "added": "2026-12-25",
       "published": "2026-12-16"
+    },
+    {
+      "id": "r-20261225-rua-survey",
+      "category": "agents",
+      "title": "Robot-Use Agent 综述 · Tingde Liu",
+      "url": "https://tingdeliu.github.io/RUA-Survey/",
+      "zh": "RUA 系统构成、Harness 设计、模型训练、实时性与评测的个人研究综述；含23篇代表工作导读。",
+      "en": "A personal research survey covering robot-use interfaces, harness design, learning, real-time control and evaluation, with 23 paper notes.",
+      "tags": [
+        "Survey",
+        "RUA",
+        "Harness"
+      ],
+      "kind": "研究综述",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261225-ruibench",
+      "category": "agents",
+      "title": "RUIBench · What Makes a Good Robot-Use Interface?",
+      "url": "https://arxiv.org/abs/2611.31115",
+      "zh": "统一感知和控制条件下对比动作抽象与交互方式，研究机器人使用接口的影响。",
+      "en": "Studies action abstractions and interaction forms under shared perception and control.",
+      "tags": [
+        "RUI",
+        "Benchmark",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261225-robolive",
+      "category": "agents",
+      "title": "RoboLive · Real-Time Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.15093",
+      "zh": "将事件触发规划、持续目标定位与高频闭环控制分离的实时操作框架。",
+      "en": "A real-time manipulation harness separating event-driven planning, continuous target grounding and high-rate control.",
+      "tags": [
+        "RUA",
+        "Real-time",
+        "Preprint"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-25"
     }
   ]
 }
