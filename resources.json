@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -625,6 +625,60 @@
       "kind": "论文预印本",
       "source": "tracker",
       "added": "2026-12-25"
+    },
+    {
+      "id": "r-20261226-embodied-harness-anatomy",
+      "category": "agents",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33998",
+      "zh": "具身智能体 Harness 综述预印本，以动作落地、连续交互和经验转化三类鸿沟组织架构与评测。",
+      "en": "Survey preprint analyzing action grounding, continuous interaction and experience transformation in embodied agent harnesses.",
+      "tags": [
+        "RUA",
+        "Harness",
+        "Survey",
+        "Evaluation"
+      ],
+      "kind": "综述预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "r-20261226-the-harness",
+      "category": "agents",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "https://arxiv.org/abs/2612.39739",
+      "zh": "通过代码、可调用策略、反应式检查与固定安全边界实现分层执行；RoboDojo Fast 对照与编译技能 Max 上限分别报告。",
+      "en": "Layered execution through code, callable policies, reactive guards and fixed shields; separates controlled Fast results from a compiled Max ceiling.",
+      "tags": [
+        "RUA",
+        "Harness",
+        "Code as Action",
+        "RoboDojo"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "r-20261226-hydrodynamics-sim2real",
+      "category": "marine",
+      "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+      "url": "https://arxiv.org/abs/2612.36147",
+      "zh": "结合水动力辨识、执行器测量与域随机化的水下航行控制；真实水池八种工况，每控制器与工况仅一次试验。",
+      "en": "Underwater trajectory control via hydrodynamics-informed training, actuator measurements and domain randomization; physical pool evaluation with one trial per controller and condition.",
+      "tags": [
+        "Underwater",
+        "Sim2Real",
+        "Control",
+        "RL"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-22"
     }
   ]
 }
