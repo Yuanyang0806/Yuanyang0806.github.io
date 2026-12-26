@@ -781,6 +781,40 @@
       "source": "tracker",
       "added": "2026-12-26",
       "published": "2026-10-03"
+    },
+    {
+      "id": "r-20261226-t3-code",
+      "category": "tools",
+      "title": "T3 Code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "zh": "编码智能体管理工作台，支持多种本地编码智能体、任务隔离、远程访问和外部MCP接入。模型费用与额度仍由对应服务决定。",
+      "en": "Open coding-agent control plane with isolated worktrees, remote clients and external MCP access; model usage remains with the provider.",
+      "tags": [
+        "Agent",
+        "Coding",
+        "MCP",
+        "Tooling"
+      ],
+      "kind": "开源项目",
+      "source": "tracker",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "r-20261226-rpent",
+      "category": "agents",
+      "title": "RPent: Agentic Infrastructure for the Physical World",
+      "url": "https://github.com/RLinf/RPent",
+      "zh": "服务化机器人智能体框架，统一规划器、环境适配、感知与动作工具、受限代码策略、经验记忆和轨迹采集。",
+      "en": "Service-oriented embodied-agent framework for planners, robot adapters, perception and action tools, sandboxed code policies, memory and trajectory collection.",
+      "tags": [
+        "RUA",
+        "Harness",
+        "Memory",
+        "Code as Policy"
+      ],
+      "kind": "开源项目",
+      "source": "tracker",
+      "added": "2026-12-26"
     }
   ]
 }
