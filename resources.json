@@ -679,6 +679,108 @@
       "source": "tracker",
       "added": "2026-12-26",
       "published": "2026-12-22"
+    },
+    {
+      "id": "r-20261226-groundedrua",
+      "category": "agents",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41331",
+      "zh": "基于机载观测和局部几何的可达性检查、偏差诊断与进度保护；300局仿真与真机示例，实验记录拟公开。",
+      "en": "Local feasibility checks, deviation diagnosis and progress preservation from onboard observations; 300 simulated episodes and physical demonstrations.",
+      "tags": [
+        "RUA",
+        "Physical grounding",
+        "Recovery"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261226-worldrua",
+      "category": "agents",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "url": "https://arxiv.org/abs/2612.38306",
+      "zh": "通过局部世界模型预演动作，针对不确定性主动观测并积累场景记忆；有仿真和小规模真机实验。",
+      "en": "Plan-sufficient internal scene models, targeted observation and rehearsal; simulation and small-scale physical evaluation.",
+      "tags": [
+        "RUA",
+        "World Model",
+        "Active perception"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "r-20261226-atomharness",
+      "category": "agents",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.22959",
+      "zh": "以可验证效果的原子动作为接口，解析控制或冻结VLA执行，LLM主要承担规划与失败恢复；12月21日更新。",
+      "en": "Verifiable action atoms, analytic or frozen VLA execution, and LLM planning and recovery; revised December 21.",
+      "tags": [
+        "Harness",
+        "RUA",
+        "Skill composition"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "r-20261226-underwater-llm-bt",
+      "category": "marine",
+      "title": "Towards Autonomous Underwater Intervention through LLM-Generated Behavior Trees for Adaptive Task-Priority Control",
+      "url": "https://doi.org/10.1109/MetroSea71084.2026.11802437",
+      "zh": "通过LLM生成行为树并调整任务优先级控制，在Stonefish和Bravo 7机械臂上仿真触碰、抓取、旋阀。",
+      "en": "LLM-generated behavior trees configure task-priority control for simulated Stonefish touching, grasping and valve rotation.",
+      "tags": [
+        "Underwater",
+        "Behavior Trees",
+        "Stonefish"
+      ],
+      "kind": "会议论文",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "r-20261226-aquacap",
+      "category": "marine",
+      "title": "AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy",
+      "url": "https://arxiv.org/abs/2609.23133",
+      "zh": "免训练水下导航与操作智能体，结构化感知和失败记忆驱动代码更新；含ROV抓取搬运示例。",
+      "en": "Training-free underwater navigation and manipulation with structured perception and failure-aware code revision; ROV grasping and transport examples.",
+      "tags": [
+        "Underwater",
+        "RUA",
+        "Code as Policy"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-09-19"
+    },
+    {
+      "id": "r-20261226-wasserman",
+      "category": "marine",
+      "title": "WasserMan: Benchmark for Underwater Manipulation Policy Learning",
+      "url": "https://github.com/dancher00/wasserman",
+      "zh": "公开水下接触操作仿真基准，含十项任务、两类载体机械臂、多种扰动与独立物理证据；论文 arXiv:2610.04536。",
+      "en": "Open simulation benchmark with ten underwater contact tasks, multiple vehicle-arm platforms, randomization and per-episode physical evidence; arXiv:2610.04536.",
+      "tags": [
+        "Underwater",
+        "Benchmark",
+        "Simulation"
+      ],
+      "kind": "开源项目",
+      "source": "tracker",
+      "added": "2026-12-26",
+      "published": "2026-10-03"
     }
   ]
 }
