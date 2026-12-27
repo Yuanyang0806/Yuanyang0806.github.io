@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -815,6 +815,42 @@
       "kind": "开源项目",
       "source": "tracker",
       "added": "2026-12-26"
+    },
+    {
+      "id": "r-20261227-eta0",
+      "category": "models",
+      "title": "η₀: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "url": "https://arxiv.org/abs/2612.40976",
+      "zh": "27B机器人使用智能体；仅用LIBERO成功交互轨迹进行后训练的版本实现跨仿真迁移，并在实体Franka移位测试中恢复。",
+      "en": "A 27B robot-use agent; simulation-only interaction post-training transfers to another simulator and recovers from displaced targets in physical Franka trials.",
+      "tags": [
+        "RUA",
+        "SFT",
+        "Sim-to-Real",
+        "OpenETA"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-27",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261227-looprua",
+      "category": "agents",
+      "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+      "url": "https://arxiv.org/abs/2612.40549",
+      "zh": "固定权重的编码智能体在人工监督下迭代双机器人穿衣程序，通过新布局验证筛选改动；最终执行不依赖VLM。",
+      "en": "Human-supervised agentic program refinement for simulated two-robot dressing, accepting changes via verification on fresh layouts; deployed program runs without a VLM.",
+      "tags": [
+        "RUA",
+        "Verification",
+        "Code as Policy",
+        "Self-Improvement"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-27",
+      "published": "2026-12-24"
     }
   ]
 }
