@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -850,6 +850,42 @@
       "kind": "论文预印本",
       "source": "tracker",
       "added": "2026-12-27",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261228-wedex",
+      "category": "papers",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "url": "https://arxiv.org/abs/2612.40532",
+      "zh": "统一Harness下评测7个前沿模型的33类实体双臂灵巧手任务，含4305次评测及消融实验，揭示重复可靠性和工具接触操作的瓶颈。",
+      "en": "Real-world bimanual dexterity benchmark of seven models on 33 tasks with 4,305 judged trials including ablations, revealing repeatability and object-on-object interaction bottlenecks.",
+      "tags": [
+        "RUA",
+        "Benchmark",
+        "Real Robot",
+        "Harness"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-28",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261228-rua-r1",
+      "category": "models",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "zh": "从Qwen3.8-27B出发在7种仿真器、13890个场景中在线强化学习，统一坐标、几何感知和动作块；含陆上物理机器人零样本实验。",
+      "en": "Online reinforcement learning from Qwen3.8-27B across seven simulators and 13,890 scenarios, using unified coordinates, geometric perception and action chunks; includes terrestrial robot zero-shot experiments.",
+      "tags": [
+        "RUA",
+        "RL",
+        "Harness",
+        "Cross-Simulator"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-28",
       "published": "2026-12-24"
     }
   ]
