@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -887,6 +887,60 @@
       "source": "tracker",
       "added": "2026-12-28",
       "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261229-openeta-rl",
+      "category": "models",
+      "title": "OpenETA-RL / ETA-RL-27B",
+      "url": "https://github.com/OpenMOSS/OpenETA-RL",
+      "zh": "12月25日发布强化学习框架，开源27B权重；仅用仿真可验证奖励训练，官方438任务评测成功率79.3%，原始指令68.2%，含陆上实体机器人零样本实验。",
+      "en": "Open reinforcement-learning framework and 27B weights trained using verifiable simulation rewards without demonstrations; author-reported 79.3% on 438 tasks, 68.2% with raw prompts, plus terrestrial real-robot transfer.",
+      "tags": [
+        "RUA",
+        "RLVR",
+        "MCP",
+        "Verification",
+        "Open Weights"
+      ],
+      "kind": "开源项目 / 技术报告",
+      "source": "tracker",
+      "added": "2026-12-29",
+      "published": "2026-12-25"
+    },
+    {
+      "id": "r-20261229-agent-guided-rl",
+      "category": "papers",
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "url": "https://arxiv.org/abs/2612.38679",
+      "zh": "推理智能体异步分析失败轨迹，生成局部动作建议，以软模仿损失引导强化学习；10项LIBERO任务、400局预算下报告6.9倍归一化成功吞吐量。",
+      "en": "A reasoning agent asynchronously analyzes failed rollouts and provides action proposals for an auxiliary imitation loss in RL; reports 6.9× normalized successful throughput on ten LIBERO tasks under a 400-episode budget.",
+      "tags": [
+        "RUA",
+        "Reinforcement Learning",
+        "Failure Recovery",
+        "Sample Efficiency"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-29",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "r-20261229-auv-shared-autonomy",
+      "category": "marine",
+      "title": "A Cognitive Architecture for Shared Autonomy in AUV Operations",
+      "url": "https://pure.hw.ac.uk/ws/portalfiles/portal/181216881/AUV2026Paper.pdf",
+      "zh": "爱丁堡大学与赫瑞瓦特大学利用本体知识和多LLM进行水下工单可行性评估、规划及执行；Stonefish无故障巡检测试，不等同真实接触作业。IEEE/OES AUV 2026同行评审稿。",
+      "en": "Ontology-grounded multi-LLM mission feasibility, planning and execution for shared underwater autonomy, evaluated on a fault-free Stonefish inspection; IEEE/OES AUV 2026 peer-reviewed manuscript, not physical contact validation.",
+      "tags": [
+        "Marine Robotics",
+        "Stonefish",
+        "Shared Autonomy",
+        "Task Planning"
+      ],
+      "kind": "会议论文同行评审稿",
+      "source": "tracker",
+      "added": "2026-12-29"
     }
   ]
 }
