@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -941,6 +941,25 @@
       "kind": "会议论文同行评审稿",
       "source": "tracker",
       "added": "2026-12-29"
+    },
+    {
+      "id": "r-20261230-ddnmpc-ibvs",
+      "category": "marine",
+      "title": "DDNMPC-IBVS: A data-driven robust visual servoing method for AUV recovery manipulators",
+      "url": "https://doi.org/10.1177/17298806261517577",
+      "zh": "针对AUV回收机械手末端视觉对准，在线估计图像雅可比并结合鲁棒预测控制及视场约束；10组成对随机仿真中均未丢失视场，未验证刚体动力学、实机回收。",
+      "en": "Online image-Jacobian estimation and robust predictive image-based visual servoing for terminal AUV recovery alignment; ten paired randomized simulations maintained field of view, without rigid-body dynamics or hardware recovery validation.",
+      "tags": [
+        "Marine Robotics",
+        "Visual Servoing",
+        "MPC",
+        "AUV Recovery",
+        "FOV"
+      ],
+      "kind": "正式期刊论文",
+      "source": "tracker",
+      "added": "2026-12-30",
+      "published": "2026-12-24"
     }
   ]
 }
