@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -960,6 +960,63 @@
       "source": "tracker",
       "added": "2026-12-30",
       "published": "2026-12-24"
+    },
+    {
+      "id": "r-20261231-rua-rsi",
+      "category": "agents",
+      "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+      "url": "https://arxiv.org/abs/2612.43061",
+      "zh": "基于实拍图像构建简化仿真并在扰动副本中预演，将技能、检查与修复规则交给在线智能体；640个留出陆上仿真场景报告79.7%成功率，直接在线基线67.8%；Franka实体两项任务共10局全通过。",
+      "en": "Builds coarse simulations from camera frames, rehearses under perturbations and transfers skills, checks and repairs to a live agent; reports 79.7% versus 67.8% live baseline across 640 held-out terrestrial scenes and 10/10 Franka trials across two tasks.",
+      "tags": [
+        "RUA",
+        "Real-to-Sim",
+        "Harness",
+        "Robustness",
+        "Real Robot"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2026-12-31",
+      "published": "2026-12-26"
+    },
+    {
+      "id": "r-20261231-subsea-autonomy-review",
+      "category": "marine",
+      "title": "Beyond Preprogrammed Paths: A Critical Review of Autonomy Challenges in Subsea Inspection Robotics",
+      "url": "https://doi.org/10.1002/rob.70403",
+      "zh": "Journal of Field Robotics综述，从实际部署视角分析水下通信、环境不确定性、算力能源及异常处理对自主巡检的限制，区分自动化与可靠自主作业。",
+      "en": "Journal of Field Robotics review of subsea inspection autonomy, addressing communication, environmental uncertainty, computing and energy limits, and the distinction between automation and dependable autonomy.",
+      "tags": [
+        "Marine Robotics",
+        "AUV",
+        "Inspection",
+        "Autonomy",
+        "Review"
+      ],
+      "kind": "正式期刊综述",
+      "source": "tracker",
+      "added": "2026-12-31",
+      "published": "2026-12-28"
+    },
+    {
+      "id": "r-20261231-archaeology-gripper",
+      "category": "marine",
+      "title": "Soft Robotic Grippers for Artifact Extraction in Underwater Archaeology: A Tactile-Aware Evaluation Framework Grounded in Field Tasks and Practical Requirements",
+      "url": "https://doi.org/10.1002/aisy.70708",
+      "zh": "结合研究者分析与水下考古专家评估，从结构适形、表面保护、沉积物穿透、环境扰动、触觉和水动力稳定性六方面比较柔性夹具；尚待工程与实地验证。",
+      "en": "Analytical and underwater archaeology expert assessment of soft grippers using six task-related dimensions, including surface preservation, sediment interaction, tactile perception and hydrodynamic stability; engineering and field validation remain open.",
+      "tags": [
+        "Marine Robotics",
+        "Underwater Archaeology",
+        "Soft Gripper",
+        "Tactile Sensing",
+        "Task Evaluation"
+      ],
+      "kind": "正式期刊论文",
+      "source": "tracker",
+      "added": "2026-12-31",
+      "published": "2026-12-27"
     }
   ]
 }
