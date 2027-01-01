@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -1017,6 +1017,43 @@
       "source": "tracker",
       "added": "2026-12-31",
       "published": "2026-12-27"
+    },
+    {
+      "id": "r-20270101-robomurphy",
+      "category": "agents",
+      "title": "RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps",
+      "url": "https://arxiv.org/abs/2612.47970",
+      "zh": "复旦与美团提出101个双臂操作任务、202个成对仿真场景，比较正常与隐蔽物理障碍工况；四个完整评测模型在单障碍和四障碍任务上的平均成功率分别为64.4%和27.0%。",
+      "en": "Fudan University and Meituan benchmark physical recovery using 101 bimanual tasks and 202 paired simulation scenes; mean success across four fully evaluated models falls from 64.4% on one-trap tasks to 27.0% on four-trap tasks.",
+      "tags": [
+        "RUA",
+        "Benchmark",
+        "Recovery",
+        "Physical Reasoning"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2027-01-01",
+      "published": "2026-12-30"
+    },
+    {
+      "id": "r-20270101-reflex-rua",
+      "category": "agents",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://arxiv.org/abs/2612.47935",
+      "zh": "结合快速世界动作模型、按需介入的视觉语言模型和轻量监测器；RoboDojo仿真中Flash模式报告71.5%成功率，相较HexaShell降低69.7% API成本与31.6%耗时。",
+      "en": "Combines a fast world-action model, on-demand vision-language reasoning and lightweight execution monitoring; on RoboDojo simulation, Flash reports 71.5% success, 69.7% lower API cost and 31.6% shorter runtime versus HexaShell.",
+      "tags": [
+        "RUA",
+        "WAM",
+        "Event Trigger",
+        "Cost",
+        "Harness"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2027-01-01",
+      "published": "2026-12-30"
     }
   ]
 }
