@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "description": "公开科研学习资料索引；原始 Feishu 收藏与后续公开科研追踪分开标注。原收藏外部链接不代表已全部复现或验证。",
   "items": [
     {
@@ -1053,6 +1053,61 @@
       "kind": "论文预印本",
       "source": "tracker",
       "added": "2027-01-01",
+      "published": "2026-12-30"
+    },
+    {
+      "id": "r-20270102-dice-vo",
+      "category": "marine",
+      "title": "DICE-VO: Directional Information and Cycle-Constrained Estimation for Underwater Stereo Visual Odometry",
+      "url": "https://www.mdpi.com/2072-4292/19/1/130",
+      "zh": "武汉大学与南京工业大学在双目里程计中利用非相邻帧、方向相关约束及滑窗联合优化减少漂移；室内水池动捕位置参考下，3D RMSE由1.932降至1.588 m（全序列对齐），并非近场机械手定位验证。",
+      "en": "Uses nonadjacent stereo-frame matches, direction-dependent constraints and joint window optimization to reduce drift; motion-capture-referenced pool trajectory 3D RMSE falls from 1.932 to 1.588 m under full-sequence alignment, not manipulator localization validation.",
+      "tags": [
+        "Underwater Robotics",
+        "Stereo Vision",
+        "Visual Odometry",
+        "Pool Experiment"
+      ],
+      "kind": "正式期刊论文",
+      "source": "tracker",
+      "added": "2027-01-02",
+      "published": "2026-12-31"
+    },
+    {
+      "id": "r-20270102-recoverscope",
+      "category": "agents",
+      "title": "RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.49571",
+      "zh": "用成对失败回放筛选恢复技能及可观测物理状态适用范围，冻结技能库后仅在匹配工况触发；RoboCasa七项仿真任务迁移至Qwen4成功率40.0%（固定重试29.3%），陆上Franka三任务40/45。",
+      "en": "Uses paired failure replays to identify observable state ranges for reusable recovery skills; the frozen library transfers to Qwen4 on seven RoboCasa simulation tasks, achieving 40.0% versus 29.3% fixed retry, and completes 40/45 terrestrial Franka trials.",
+      "tags": [
+        "RUA",
+        "Recovery",
+        "Skill Library",
+        "Physical Evidence",
+        "Real Robot"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2027-01-02",
+      "published": "2026-12-31"
+    },
+    {
+      "id": "r-20270102-phaserua",
+      "category": "agents",
+      "title": "Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.48877",
+      "zh": "西南交通大学将语义决策和重复几何调整分离，用局部反馈控制并在关键操作阶段移交VLM；LIBERO-PRO仿真同模型各120局，113/120对112/120，平均耗时下降29.66%，每局推理token下降55.77%。",
+      "en": "Allocates semantic decisions to a VLM and recurring geometric adjustments to local feedback skills; on LIBERO-PRO simulation with 120 episodes per method using the same model, success is 113/120 versus 112/120, mean runtime falls 29.66%, and reasoning tokens per episode fall 55.77%.",
+      "tags": [
+        "RUA",
+        "Hybrid Control",
+        "Decision Allocation",
+        "Efficiency"
+      ],
+      "kind": "论文预印本",
+      "source": "tracker",
+      "added": "2027-01-02",
       "published": "2026-12-30"
     }
   ]
